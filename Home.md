@@ -13,11 +13,11 @@ Watch this space... We are looking to branch out into fresh fish, eggs, dairy pr
 Emma Ashley
 
 ## Dev Team
-Emma Ashley @emmanio
-Lauren Hart @lauren-hart
-Amy Han @amy-han
-Zaine Kingi @rous6026nz
-Lisa Serous @Zuzatoy
+* Emma Ashley @emmanio
+* Lauren Hart @lauren-hart
+* Amy Han @amy-han
+* Zaine Kingi @rous6026nz
+* Lisa Serous @Zuzatoy
 
 ## Assisted by
 Rich Churcher @richchurcher
