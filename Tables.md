@@ -5,7 +5,7 @@
 | id         | integer | PK          |
 | name       | string  |             |
 | email      | integer | UNIQUE      |
-| password   | string  |             |
+| hash       | string  |             |
 | lat        | integer |             |
 | long       | integer |             |
 | address    | string  |             |
