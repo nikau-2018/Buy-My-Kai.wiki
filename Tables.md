@@ -4,7 +4,7 @@
 | --------   | ------- | ----------- |
 | id         | integer | PK          |
 | name       | string  |             |
-| email      | integer | UNIQUE      |
+| email      | string  | UNIQUE      |
 | hash       | string  |             |
 | lat        | integer |             |
 | long       | integer |             |
@@ -27,6 +27,6 @@
 | description | string    |              |
 | category    | string    |              |
 | organic     | boolean   |              |
-| freerange  | boolean   |              |
+| freerange  | boolean    |              |
 | hours       | string    |              |
 
