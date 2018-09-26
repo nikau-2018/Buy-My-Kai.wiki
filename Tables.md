@@ -15,7 +15,7 @@
 | product_id | integer | FK          |
 
 
-## product
+## products
 
 
 | Column      | Type      | Constraints  |
