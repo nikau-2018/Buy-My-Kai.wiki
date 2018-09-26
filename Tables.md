@@ -6,8 +6,8 @@
 | name       | string  |             |
 | email      | string  | UNIQUE      |
 | hash       | string  |             |
-| lat        | integer |             |
-| long       | integer |             |
+| lat        | float   |             |
+| long       | float   |             |
 | address    | string  |             |
 | suburb     | string  |             |
 | city       | string  |             |
