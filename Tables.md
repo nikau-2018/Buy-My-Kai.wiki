@@ -6,9 +6,12 @@
 | name       | string  |             |
 | email      | integer | UNIQUE      |
 | hash       | string  |             |
-| lat-long   | string  |             |
+| lat        | integer |             |
+| long       | integer |             |
 | address    | string  |             |
-| product_id | string  | FK          |
+| suburb     | string  |             |
+| city       | string  |             |
+| product_id | integer | FK          |
 | hours      | string  |             |
 
 ## product
@@ -17,11 +20,11 @@
 | Column      | Type      | Constraints  |
 | ----------  | --------- | ------------ |
 | id          | integer   | PK           |
-| name        | integer   |              |
-| price       | integer   |              |
-| quantity    | integer   |              |
-| description | integer   |              |
-| category    | integer   |              |
-| organic     | integer   |              |
-| free-range  | integer   |              |
+| name        | string    |              |
+| price       | string    |              |
+| quantity    | string    |              |
+| description | string    |              |
+| category    | string    |              |
+| organic     | boolean   |              |
+| free-range  | boolean   |              |
 
