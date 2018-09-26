@@ -27,6 +27,6 @@
 | description | string    |              |
 | category    | string    |              |
 | organic     | boolean   |              |
-| free-range  | boolean   |              |
+| freerange  | boolean   |              |
 | hours       | string    |              |
 
