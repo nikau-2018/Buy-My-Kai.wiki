@@ -13,7 +13,7 @@
 | city       | string  |             |
 | postcode   | integer |             |
 | product_id | integer | FK          |
-| hours      | string  |             |
+
 
 ## product
 
@@ -28,4 +28,5 @@
 | category    | string    |              |
 | organic     | boolean   |              |
 | free-range  | boolean   |              |
+| hours       | string    |              |
 
