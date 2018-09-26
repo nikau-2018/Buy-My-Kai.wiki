@@ -3,12 +3,12 @@
 | Column     | Type    | Constraints |
 | --------   | ------- | ----------- |
 | id         | integer | PK          |
-| name       | string  | UNIQUE      |
-| email      | integer |             |
+| name       | string  |             |
+| email      | integer | UNIQUE      |
 | hash       | string  |             |
 | lat-long   | string  |             |
 | address    | string  |             |
-| product_id | string  |             |
+| product_id | string  | FK          |
 | hours      | string  |             |
 
 ## product
@@ -17,11 +17,11 @@
 | Column      | Type      | Constraints  |
 | ----------  | --------- | ------------ |
 | id          | integer   | PK           |
-| name        | integer   | FK: users.id |
-| price       | integer   | FK: foods.id |
-| quantity    | integer   | FK: foods.id |
-| description | integer   | FK: foods.id |
-| category    | integer   | FK: foods.id |
-| organic     | integer   | FK: foods.id |
-| free-range  | timestamp |              |
+| name        | integer   |              |
+| price       | integer   |              |
+| quantity    | integer   |              |
+| description | integer   |              |
+| category    | integer   |              |
+| organic     | integer   |              |
+| free-range  | integer   |              |
 
