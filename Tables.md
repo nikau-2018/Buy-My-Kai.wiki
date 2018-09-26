@@ -11,6 +11,7 @@
 | address    | string  |             |
 | suburb     | string  |             |
 | city       | string  |             |
+| postcode   | integer |             |
 | product_id | integer | FK          |
 | hours      | string  |             |
 
