@@ -12,7 +12,6 @@
 | suburb     | string  |             |
 | city       | string  |             |
 | postcode   | integer |             |
-| product_id | integer | FK          |
 
 
 ## products
@@ -21,6 +20,7 @@
 | Column      | Type      | Constraints  |
 | ----------  | --------- | ------------ |
 | id          | integer   | PK           |
+| users_id    | integer   | FK           |
 | name        | string    |              |
 | price       | string    |              |
 | quantity    | string    |              |
