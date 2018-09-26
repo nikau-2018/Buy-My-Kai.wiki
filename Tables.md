@@ -20,7 +20,7 @@
 | Column      | Type      | Constraints  |
 | ----------  | --------- | ------------ |
 | id          | integer   | PK           |
-| users_id    | integer   | FK           |
+| user_id     | integer   | FK           |
 | name        | string    |              |
 | price       | string    |              |
 | quantity    | string    |              |
