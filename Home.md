@@ -20,6 +20,6 @@ Emma Ashley
 * Lisa Serous @Zuzatoy
 
 ## Assisted by
-Rich Churcher @richchurcher
-Emily Parkes @emilyparkes
+* Rich Churcher @richchurcher
+* Emily Parkes @emilyparkes
 
