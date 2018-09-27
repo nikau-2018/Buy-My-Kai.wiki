@@ -1,6 +1,7 @@
 ## Routes
 
 User routes will precede with /api/v1/users
+
 Product routes will precede with /api/v1/products
 
 ### POST /adduser
