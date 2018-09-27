@@ -2,7 +2,9 @@
 
 ## Wednesday 
 
-* 
+* A rocky start, but we ended the day well.
+* Completed all our tickets for the following day
+* Mapped out our routes, db functions and data tables
 
 ## Thursday
 
