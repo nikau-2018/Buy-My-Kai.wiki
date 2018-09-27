@@ -12,7 +12,8 @@
 | suburb     | string  |             |
 | city       | string  |             |
 | postcode   | integer |             |
-
+| description| string  |             |
+| hours      | string  |             |
 
 ## products
 
@@ -28,5 +29,4 @@
 | category    | string    |              |
 | organic     | boolean   |              |
 | freerange  | boolean    |              |
-| hours       | string    |              |
 
