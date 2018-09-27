@@ -14,7 +14,7 @@ Product routes will precede with ```/api/v1/products```
 }
 ```
 
-### POST /addproduce
+### POST /addproduct
 
 ```js
 {
