@@ -17,9 +17,6 @@ Make the world a better place
 
 # Team
 
-## Project Manager
-Emma Ashley
-
 ## Dev Team
 * Emma Ashley @emmanio
 * Lauren Hart @lauren-hart
