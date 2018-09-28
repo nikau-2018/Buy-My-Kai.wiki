@@ -15,3 +15,11 @@
 * Team walk for fresh air was good.
 * We were easily distracted today, but we managed to get on with our tickets. 
 * We were good at not staying blocked for long, and asked for help when we needed it. 
+
+## Friday
+
+* This morning we ironed out some issues we were having with our input fields on the register component. When we removed the state from the user object we had it working. 
+* We successfully tested our post login route, we mobbed programmed it. This worked really well, we were all learning from it and could all enjoy the satisfaction of getting it to work. 
+* We had a great team lunch (missed Lisa though). 
+* Git hub pull requests are going smoothly, we are good at opening new branches, merging the pull requests and pulling down development often. 
+* We have most of our MVP completed we are waiting on the token for the auth in order to complete the profile and add product pages. 
