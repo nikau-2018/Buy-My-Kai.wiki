@@ -25,5 +25,5 @@
 * Git hub pull requests are going smoothly, we are good at opening new branches, merging the pull requests and pulling down development often. 
 * We have most of our MVP completed we are waiting on the token for the auth in order to complete the profile and add product pages. 
 * Token isn't working. A random hash key works, but the ENV file isn't working. 
-* Blocked on suburb search, we are getting a success message even though the object is empty. 
+* Blocked on suburb search, we are getting a success message even though the object is empty. Blocked for at least two hours. Had Emily working on it too. Eventually we with a lot of persistent and eyes we managed to solve it. Major win for today. 
 * Air con smelt
