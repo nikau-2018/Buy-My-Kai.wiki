@@ -24,3 +24,6 @@
 * We had a great team lunch (missed Lisa though). 
 * Git hub pull requests are going smoothly, we are good at opening new branches, merging the pull requests and pulling down development often. 
 * We have most of our MVP completed we are waiting on the token for the auth in order to complete the profile and add product pages. 
+* Token isn't working. A random hash key works, but the ENV file isn't working. 
+* Blocked on suburb search, we are getting a success message even though the object is empty. 
+* Air con smelt
