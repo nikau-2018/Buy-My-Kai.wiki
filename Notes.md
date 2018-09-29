@@ -27,3 +27,12 @@
 * Token isn't working. A random hash key works, but the ENV file isn't working. 
 * Blocked on suburb search, we are getting a success message even though the object is empty. Blocked for at least two hours. Had Emily working on it too. Eventually we with a lot of persistent and eyes we managed to solve it. Major win for today. 
 * Air con smelt
+
+## Saturday
+
+* We have gone through some testing (not tdd) to pick up any bugs and what we need to do for the day
+* Lauren and Emma were blocked for a while on mapping state to props. Spent most of the day figuring it out. Ev* eventually got there with the help of Emily/George. We just needed a ternary to check if props was actually there first before mapping over it. We were disappointed with the length of time we spent on it, but on the plus side a lot was learnt about redux, state, props and debugging. Was a good win when we got there. 
+* Token is working now
+* Have more seed data to work with. 
+
+
