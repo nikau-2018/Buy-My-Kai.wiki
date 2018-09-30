@@ -35,4 +35,9 @@
 * Token is working now
 * Have more seed data to work with. 
 
+## Sunday
+* Working on map functionality - Lisa and Amy. Look at markers function. 
+* Lauren and Emma are working on trying to get some tests up and running
+* Zaine is working on the auth and ID/token
+
 
