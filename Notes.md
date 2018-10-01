@@ -40,4 +40,16 @@
 * Lauren and Emma are working on trying to get some tests up and running
 * Zaine is working on the auth and ID/token
 
+## Monday
+* Today was an interesting day... we came across many issues. 
+* The token was our biggest block
+* Design decision this morning to go in a different direction
+* We had some major git hub issues, we have committed to committing more tomorrow.
+* We got two tests running
+* We got register to work
+* Map works, we can plot points now
+* Component did mount for re-rendering, was difficult to get the guidance we needed on that
+
+
+
 
