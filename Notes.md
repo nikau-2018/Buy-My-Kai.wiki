@@ -50,6 +50,14 @@
 * Map works, we can plot points now
 * Component did mount for re-rendering, was difficult to get the guidance we needed on that
 
+## Tuesday
+* Team morale is up today, spirits are high. Things are starting to fall into place.
+* Our knowledge of redux is getting better and we are feeling more confident. We managed to add a product to a user ID and were able to retrieve it from the store to display on the seller's profile page
+* Styling looks amazing! Still got a few things to work on. 
+* We are all feeling really excited about our product.
+* Working with Zaine this morning to talk over getting the id from local storage to be able to use. We feel like we are slowly starting to understand a bit of auth too. 
+
+
 
 
 
